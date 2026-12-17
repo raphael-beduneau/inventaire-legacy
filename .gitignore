@@ -1,0 +1,10 @@
+#Secrets et environnement
+.env
+
+#Fichiers Java compilés
+target/
+.class
+
+#Fichiers temporaires et sauvegardes
+.bak
+*.tmp
