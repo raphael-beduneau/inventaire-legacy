@@ -1,5 +1,7 @@
 # inventaire-legacy
 
+AGRIODOS Jonathan BEDUNEAU Raphael
+
 Petite application Java de gestion de panier et de stock, reprise d'un dépôt existant et
 remise en état dans le cadre du TP 06 (module CI/CD). La version `1.0.0` est en cours de préparation.
 
